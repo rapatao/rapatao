@@ -49,13 +49,13 @@ My engineering philosophy centers on clean, idiomatic code, decoupling complex b
 
 ## Featured Projects
 
-- **[Ruleset Engine](https://github.com/rapatao/ruleset-engine)**: A lightweight, extensible rules engine for high-performance expression evaluation. It enables developers to decouple complex business logic from core application code using native Kotlin or scriptable engines like GraalVM.
-- **[pr-checker-go](https://github.com/rapatao/pr-checker-go)**: A standalone macOS menu bar application that monitors GitHub Pull Requests, enhancing visibility and workflow efficiency across repositories.
+- **[Ruleset Engine](https://github.com/rapatao/ruleset-engine)**: A lightweight, extensible rules engine for high-performance expression evaluation. It enables developers to decouple complex business logic from core application code, with interchangeable engines: native Kotlin, or JavaScript through Rhino or GraalJS.
+- **[pr-checker-go](https://github.com/rapatao/pr-checker-go)**: A macOS menu bar application that lists your open GitHub and Gitea pull requests, grouped by repository, with review decision and CI check status.
 - **[SendGrid Mock](https://github.com/rapatao/sendgrid-mock)**: A development-focused service that simulates the SendGrid API. It provides a local, cost-effective environment to test email integrations and inspect payloads without hitting production APIs.
-- **[md2](https://github.com/rapatao/md2)**: A fast, extensible Go CLI that converts Markdown files to PDF, HTML, and other formats, using a two-stage rendering strategy with optional Mermaid diagram support.
+- **[md2](https://github.com/rapatao/md2)**: A fast, extensible Go CLI that converts Markdown files to PDF, HTML, EPUB, DOCX and plain text, pure Go by default, with Mermaid, D2 and PlantUML diagram support.
 - **[aseprite-macos-build](https://github.com/rapatao/aseprite-macos-build)**: An automated build system that streamlines the compilation and native packaging of Aseprite on macOS, simplifying complex dependency management and build steps.
-- **[Virtual Display](https://github.com/rapatao/virtual-display)**: A macOS menu bar app that mirrors a resizable region of the screen into a standalone window, so any meeting app can share an arbitrary rectangle. Includes region presets, global shortcuts, a URL scheme for scripting, recording, and Lua plugins.
-- **[btmgr](https://github.com/rapatao/btmgr)**: A macOS GUI tool written in Go for managing background tasks, login items, launch agents, and daemons, everything shown in System Settings → General → Login Items & Extensions.
+- **[Virtual Display](https://github.com/rapatao/virtual-display)**: A macOS menu bar app that mirrors a resizable region of the screen into a standalone window, so any meeting app can share an arbitrary rectangle. Includes region presets, drawing over the region, hidden apps kept out of the share, global shortcuts, a URL scheme for scripting, screenshots and recording, and Lua plugins.
+- **[secret-manager](https://github.com/rapatao/secret-manager)**: A self-hosted key-value secret manager for Kubernetes, written in Go. It syncs paths into Kubernetes Secrets, restarts workloads on change, and keeps a version history, with a CLI, Web UI and local encrypted vault in a single binary and no database.
 
 ## Latest Insights
 
